@@ -43,7 +43,7 @@ It should be something like C:\Users\<username>\\.ethos
 
 ![image](https://user-images.githubusercontent.com/50834778/110910759-12068800-8312-11eb-8af1-82dfc3c1325a.png)
 
-#### Post your new translation file to github so that it can be taken into account in the next release
+### Publish your new translation file to github so that it can be taken into account in the next release
 
 ![image](https://user-images.githubusercontent.com/50834778/110911151-9ce78280-8312-11eb-9427-b9e984f1c1e7.png)
 
