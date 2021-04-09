@@ -1,5 +1,9 @@
 # Download the simulator installation program on your computer
 
+Latest simulators can be found here:
+https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/tag/simulators
+
+Download them on your computer
 ![image](https://user-images.githubusercontent.com/50834778/110784874-7e2db100-826a-11eb-8cbf-d56001b5d997.png)
 
 # Double click to install
