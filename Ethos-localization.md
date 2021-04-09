@@ -4,7 +4,7 @@ Thank you for helping on FrSky ETHOS localization!
 
 ### What you need
 
-1) the Ethos simulator (installation is explained [here](simulator.md))
+1) the Ethos simulator (installation is explained [here](https://github.com/FrSkyRC/ETHOS-Feedback-Community/wiki/Ethos-simulators))
 2) a text editor which is able to read / write your translations in UTF-8 encoding (i.e. Visual Studio Code)
 
 ### Preparation
