@@ -9,6 +9,7 @@ SD Card paths
 - SD Card (drive letter)/audio/ (user sound files)
 - SD Card (drive letter)/audio/en/system (system sound files)
 - SD Card (drive letter)/bitmaps/user/ (user model images. Image size for the main X20 screen is 300x280 and 180x166 for the X10)
+- SD Card (drive letter)/bitmaps/gps (maps for GPS location display)
 - SD Card (drive letter)/Firmware/ (Store firmware for flashing DT-ISRM, receivers and other devices)
 - SD Card (drive letter)/Logs/ (Data logging stored here)
 - SD Card (drive letter)/models/ (Model files stored here)
