@@ -21,7 +21,7 @@ The Horus systems use only the SD card and the bitmaps are stored on the SD.
 
 #### Flashing X20 and X10 ETHOS Firmware Update
 
-Before flashing a new firmware update always make a backup of the model files and the radio.bin to your PC
+**Before flashing a new firmware update always make a backup of the model files and the radio.bin to your PC**
 
 *The X20, X10S Express and X10 ISRM each have their own file sets with the exception of the Horus systems that share the same audio and bitmap files.*
 
