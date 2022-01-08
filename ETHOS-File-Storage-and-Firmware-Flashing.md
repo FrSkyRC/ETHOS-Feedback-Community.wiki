@@ -19,7 +19,7 @@ SD Card paths
 
 The Horus systems use only the SD card and the bitmaps are stored on the SD.
 
-#### Flashing X20 and X10 ETHOS Firmware Update
+#### Flashing X20, X20S, X10 and X12S ETHOS Firmware Update
 
 **Before flashing a new firmware update always make a backup of the model files and the radio.bin to your PC**
 
