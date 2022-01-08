@@ -19,11 +19,13 @@ SD Card paths
 
 The Horus systems use only the SD card and the bitmaps are stored on the SD.
 
-#### Flashing X20 and X10 ETHOS 0.0.16 Firmware Update
+#### Flashing X20 and X10 ETHOS Firmware Update
+
+Before flashing a new firmware update always make a backup of the model files and the radio.bin to your PC
 
 *The X20, X10S Express and X10 ISRM each have their own file sets with the exception of the Horus systems that share the same audio and bitmap files.*
 
-ETHOS 0.0.16 uses a new bootloader. Flash the bootloader.bin to the X20 or X10 using OpenTX Companion power OFF. Disconnect X20 or X10 from PC.
+(ETHOS 0.0.16 and above uses a new bootloader. Flash the bootloader.bin to the X20 or X10 using OpenTX Companion power OFF. Disconnect X20 or X10 from PC.)
 
 - While holding Enter down press power on.
 - System displays "Bootloader".
