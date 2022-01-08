@@ -34,8 +34,6 @@ The Horus systems use only the SD card and the bitmaps are stored on the SD.
 - Copy the ETHOS firmware.bin file to the SD card root. Name must be firmware.bin.
 - Copy the new auto files to the SD and overwrite existing files (see path info above)
 - Copy the new bitmap files to the USB drive and and overwrite existing files (see path info above)
-- Delete all models (see path info above)
-- Delete radio file (see path info above)
 - Eject both drives.
 - Disconnect USB cable.
 - System displays flash progress bar.
