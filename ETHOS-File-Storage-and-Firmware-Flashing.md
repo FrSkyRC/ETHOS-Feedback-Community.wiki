@@ -12,8 +12,9 @@ SD Card paths
 - SD Card (drive letter)/bitmaps/gps (maps for GPS location display)
 - SD Card (drive letter)/Firmware/ (Store firmware for flashing DT-ISRM, receivers and other devices)
 - SD Card (drive letter)/Logs/ (Data logging stored here)
-- SD Card (drive letter)/models/ (Model files stored here)
+- SD Card (drive letter)/models/ (Model files stored here.Starting with Alpha 17 there are Sub Folders for each user created model folder.) 
 - SD Card (drive letter)/screenshots/ (Screenshots stored here)
+- SD Card (drive letter)/scripts/ (Lua scripts stored here)
 - SD Card (drive letter)/radio.bin (the radio file that stores system settings)
 - SD Card (drive letter)/ (ETHOS firmware bin placed here to flash system. File is deleted by system after flash complete)
 
