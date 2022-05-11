@@ -62,9 +62,9 @@ SD Card paths (SD card use is optional) :
 
 - While holding Enter down press power on.
 - System displays "Bootloader".
-- Connect system to Windows PC using data USB C cable.
+- Connect system to Windows PC using data USB-C cable.
 - System displays "USB Connected" and two File Explorer drive windows open on PC
-- Copy the ETHOS firmware.bin file to the SD card root. Name must be firmware.bin.  On the X18 copy to NAND drive root. 
+- Copy the Ethos firmware.bin file to the SD card root. Name must be firmware.bin.  On the X18 copy to NAND drive root. 
 - Copy the new auto files to the SD and overwrite existing files (see path info above)
 - Copy the new bitmap files to the USB drive and and overwrite existing files (see path info above)
 - Eject both drives.
