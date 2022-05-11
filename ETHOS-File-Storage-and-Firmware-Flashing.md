@@ -63,8 +63,6 @@ SD Card paths
 
 *The X20, X20S, X18, X10S Express, X10 ISRM and X12S ISRM each have their own file sets with the exception of the Horus systems that share the same audio and bitmap files.*
 
-(ETHOS 0.0.16 and above uses a new bootloader. Flash the bootloader.bin to the X20 or X10 using OpenTX Companion power OFF. Disconnect X20 or X10 from PC.)
-
 - While holding Enter down press power on.
 - System displays "Bootloader".
 - Connect system to Windows PC using data USB C cable.
