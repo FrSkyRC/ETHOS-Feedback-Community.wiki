@@ -5,7 +5,7 @@ The Ethos Suite application automates the firmware, audio and bitmap updates.
 
 **X20, X20S, X10E, X10 ISRM and X12 ISRM** 
 
-The X20S/X20 uses an internal virtual USB flash memory drive and the SD card for file storage. The following is how the files are currently arranged on the X20 systems.
+The X20S and X20 uses an internal virtual USB flash memory drive and the SD card for file storage. The following is how the files are currently arranged on the X20 systems.
 
 Flash Drive path :
 - Flash Drive (drive letter)/bitmaps/system (the bitmaps that are used for the screen displays and icons are stored here)
