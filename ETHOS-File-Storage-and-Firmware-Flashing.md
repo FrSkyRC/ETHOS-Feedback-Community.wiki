@@ -44,7 +44,7 @@ NAND Drive paths
 - NAND (drive letter)/nand.version (nand.version is used by ETHOS SUITE to store files version)
 - NAND (drive letter)/ (ETHOS firmware.frsk placed here to flash system. File is deleted by system after flash complete)
 
-SD Card paths
+SD Card paths (SD card use is optional) 
 
 - SD Card (drive letter)/audio/ (user sound files)
 - SD Card (drive letter)/audio/en/system (system sound files)
