@@ -17,7 +17,7 @@ SD Card paths :
 - SD Card (drive letter)/bitmaps/gps (maps for GPS location display)
 - SD Card (drive letter)/firmware (Store firmware for flashing DT-ISRM, receivers and other devices)
 - SD Card (drive letter)/logs (Data logging stored here)
-- SD Card (drive letter)/models (Model files stored here. There are Sub Folders for each user created model folder.) 
+- SD Card (drive letter)/models (Model files stored here, there are Sub Folders for each user created model folder) 
 - SD Card (drive letter)/screenshots (Screenshots stored here)
 - SD Card (drive letter)/scripts (Lua scripts stored here)
 - SD Card (drive letter)/radio.bin (the radio file that stores system settings)
