@@ -37,7 +37,7 @@ NAND Drive paths :
 - NAND (drive letter)/bitmaps/gps (maps for GPS location display)
 - NAND (drive letter)/firmware (Store firmware for flashing receivers and other devices)
 - NAND (drive letter)/logs (Data logging stored here)
-- NAND (drive letter)/models (Model files stored here) There are Sub Folders for each user created model folder.
+- NAND (drive letter)/models (Model files stored here, there are Sub Folders for each user created model folder)
 - NAND (drive letter)/screenshots (Screenshots stored here)
 - NAND (drive letter)/scripts (Lua scripts stored here)
 - NAND (drive letter)/radio.bin (the radio file is created by the system when first used and stores system settings)
