@@ -26,36 +26,36 @@ The Horus systems use only the SD card and the bitmaps are stored on the SD.
 
 FLASH Drive paths
 
-FLASH (drive letter)/bitmaps/system (the bit maps that are used for the screen displays and icons are stored here)
-FLASH (drive letter) Flash.version (Flash.version is used by ETHOS SUITE to store files version)
+- FLASH (drive letter)/bitmaps/system (the bit maps that are used for the screen displays and icons are stored here)
+- FLASH (drive letter) Flash.version (Flash.version is used by ETHOS SUITE to store files version)
 
 NAND Drive paths
 
-NAND (drive letter)/audio/ (user sound files)
-NAND (drive letter)/audio/en/system (system sound files)
-NAND (drive letter)/bitmaps/models (model images. Image size for the main X18 screen is 180x166) 
-NAND (drive letter)/bitmaps/gps (maps for GPS location display)
-NAND (drive letter)/Firmware/ (Store firmware for flashing receivers and other devices)
-NAND (drive letter)/Logs/ (Data logging stored here)
-NAND (drive letter)/models/ (Model files stored here) There are Sub Folders for each user created model folder.
-NAND (drive letter)/screenshots/ (Screenshots stored here)
-NAND (drive letter)/scripts/ (Lua scripts stored here)
-NAND (drive letter)/radio.bin (the radio file is created by the system when first used and stores system settings)
-NAND (drive letter)/nand.version (nand.version is used by ETHOS SUITE to store files version)
-NAND (drive letter)/ (ETHOS firmware.frsk placed here to flash system. File is deleted by system after flash complete)
+- NAND (drive letter)/audio/ (user sound files)
+- NAND (drive letter)/audio/en/system (system sound files)
+- NAND (drive letter)/bitmaps/models (model images. Image size for the main X18 screen is 180x166) 
+- NAND (drive letter)/bitmaps/gps (maps for GPS location display)
+- NAND (drive letter)/Firmware/ (Store firmware for flashing receivers and other devices)
+- NAND (drive letter)/Logs/ (Data logging stored here)
+- NAND (drive letter)/models/ (Model files stored here) There are Sub Folders for each user created model folder.
+- NAND (drive letter)/screenshots/ (Screenshots stored here)
+- NAND (drive letter)/scripts/ (Lua scripts stored here)
+- NAND (drive letter)/radio.bin (the radio file is created by the system when first used and stores system settings)
+- NAND (drive letter)/nand.version (nand.version is used by ETHOS SUITE to store files version)
+- NAND (drive letter)/ (ETHOS firmware.frsk placed here to flash system. File is deleted by system after flash complete)
 
 SD Card paths
 
-SD Card (drive letter)/audio/ (user sound files)
-SD Card (drive letter)/audio/en/system (system sound files)
-SD Card (drive letter)/bitmaps/models (model images. Image size for the main X18 screen is 180x166) 
-SD Card (drive letter)/bitmaps/gps (maps for GPS location display)
-SD Card (drive letter)/Firmware/ (Store firmware for flashing receivers and other devices)
-SD Card (drive letter)/Logs/ (Data logging stored here)
-SD Card (drive letter)/models/ (Model files stored here) There are Sub Folders for each user created model folder.
-SD Card (drive letter)/screenshots/ (Screenshots stored here)
-SD Card (drive letter)/scripts/ (Lua scripts stored here)
-SD Card (drive letter)/sdcard.version (sdcard.version is used by ETHOS SUITE to store files version)
+- SD Card (drive letter)/audio/ (user sound files)
+- SD Card (drive letter)/audio/en/system (system sound files)
+- SD Card (drive letter)/bitmaps/models (model images. Image size for the main X18 screen is 180x166) 
+- SD Card (drive letter)/bitmaps/gps (maps for GPS location display)
+- SD Card (drive letter)/Firmware/ (Store firmware for flashing receivers and other devices)
+- SD Card (drive letter)/Logs/ (Data logging stored here)
+- SD Card (drive letter)/models/ (Model files stored here) There are Sub Folders for each user created model folder.
+- SD Card (drive letter)/screenshots/ (Screenshots stored here)
+- SD Card (drive letter)/scripts/ (Lua scripts stored here)
+- SD Card (drive letter)/sdcard.version (sdcard.version is used by ETHOS SUITE to store files version)
 
 #### Flashing X20, X20S, X18, X10 and X12S ETHOS Firmware Update
 
