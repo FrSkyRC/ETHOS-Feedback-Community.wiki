@@ -12,7 +12,7 @@ Flash Drive path :
 
 SD Card paths :
 - SD Card (drive letter)/audio (user sound files)
-- SD Card (drive letter)/audio/en/system (system sound files)
+- SD Card (drive letter)/audio/en/system (english system sound files)
 - SD Card (drive letter)/bitmaps/models (user model images)
 - SD Card (drive letter)/bitmaps/gps (maps for GPS location display)
 - SD Card (drive letter)/firmware (Store firmware for flashing DT-ISRM, receivers and other devices)
@@ -21,31 +21,31 @@ SD Card paths :
 - SD Card (drive letter)/screenshots (Screenshots stored here)
 - SD Card (drive letter)/scripts (Lua scripts stored here)
 - SD Card (drive letter)/radio.bin (the radio file that stores system settings)
-- SD Card (drive letter) (ETHOS firmware bin placed here to flash system. File is deleted by system after flash complete)
+- SD Card (drive letter)/firmware.bin (Ethos firmware binary placed here to flash system. File is deleted by system after flash complete)
 
 The Horus systems use only the SD card and the bitmaps are stored on the SD.
 
 **X18 Tandem**
 
 FLASH Drive paths :
-- FLASH (drive letter)/bitmaps/system (the bit maps that are used for the screen displays and icons are stored here)
+- FLASH (drive letter)/bitmaps/system (the bitmaps that are used for the screen displays and icons are stored here)
 
 NAND Drive paths :
-- NAND (drive letter)/audio/ (user sound files)
-- NAND (drive letter)/audio/en/system (system sound files)
+- NAND (drive letter)/audio (user sound files)
+- NAND (drive letter)/audio/en/system (english system sound files)
 - NAND (drive letter)/bitmaps/models (model images. Image size for the main X18 screen is 180x166) 
 - NAND (drive letter)/bitmaps/gps (maps for GPS location display)
-- NAND (drive letter)/Firmware/ (Store firmware for flashing receivers and other devices)
-- NAND (drive letter)/Logs/ (Data logging stored here)
-- NAND (drive letter)/models/ (Model files stored here) There are Sub Folders for each user created model folder.
-- NAND (drive letter)/screenshots/ (Screenshots stored here)
-- NAND (drive letter)/scripts/ (Lua scripts stored here)
+- NAND (drive letter)/firmware (Store firmware for flashing receivers and other devices)
+- NAND (drive letter)/logs (Data logging stored here)
+- NAND (drive letter)/models (Model files stored here) There are Sub Folders for each user created model folder.
+- NAND (drive letter)/screenshots (Screenshots stored here)
+- NAND (drive letter)/scripts (Lua scripts stored here)
 - NAND (drive letter)/radio.bin (the radio file is created by the system when first used and stores system settings)
-- NAND (drive letter)/ (ETHOS firmware.frsk placed here to flash system. File is deleted by system after flash complete)
+- NAND (drive letter)/firmware.bin (Ethos firmware binary placed here to flash system. File is deleted by system after flash complete)
 
 SD Card paths (SD card use is optional) :
 - SD Card (drive letter)/audio (user sound files)
-- SD Card (drive letter)/audio/en/system (system sound files)
+- SD Card (drive letter)/audio/en/system (english system sound files)
 - SD Card (drive letter)/bitmaps/models (model images. Image size for the main X18 screen is 180x166) 
 - SD Card (drive letter)/bitmaps/gps (maps for GPS location display)
 - SD Card (drive letter)/firmware (Store firmware for flashing receivers and other devices)
