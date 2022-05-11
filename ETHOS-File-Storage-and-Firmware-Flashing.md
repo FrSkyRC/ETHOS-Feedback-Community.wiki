@@ -1,4 +1,4 @@
-#### ETHOS File Storage
+#### Ethos File Storage
 
 For Ethos Suite application information go to the FrSky Ethos website https://ethos.frsky-rc.com/
 The Ethos Suite application automates the firmware, audio and bitmap updates.
