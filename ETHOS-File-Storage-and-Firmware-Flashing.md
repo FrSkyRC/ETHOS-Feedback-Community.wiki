@@ -1,6 +1,6 @@
 #### ETHOS File Storage
 
-For ETHOS SUITE PC application information go to the FrSky ETHOS website https://ethos.frsky-rc.com/
+For ETHOS SUITE PC application information go to the FrSky ETHOS website https://ethos.frsky-rc.com/  The ETHOS SUITE PC application automates the firmware, audio and bitmap updates.  
 
 **X20, X20S, X10E, X10 ISRM and X12 ISRM** 
 
