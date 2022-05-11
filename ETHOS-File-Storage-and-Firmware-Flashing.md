@@ -1,5 +1,7 @@
 #### ETHOS File Storage
 
+For ETHOS SUITE PC application information go to the FrSky ETHOS website https://ethos.frsky-rc.com/
+
 **X20, X20S, X10E, X10 ISRM and X12 ISRM** 
 
 The X20S/X20 uses an internal virtual USB flash memory drive and the SD card for file storage. The following is how the files are currently arranged on the X20 systems.
@@ -76,8 +78,6 @@ SD Card paths (SD card use is optional)
 - When flash complete power system OFF and then ON.
 
 For X10 bitmaps are on SD card.
-
-Once the mew bootloader is installed future firmware updates can be done by simply putting the firmware.bin on the root of the SD card, installing the card and powering on the system with the Enter held down. The system detects the firmware and flashes the system.
 
 #### Flashing TD-ISRM
 
