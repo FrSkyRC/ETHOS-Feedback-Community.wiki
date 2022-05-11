@@ -63,7 +63,7 @@ SD Card paths (SD card use is optional)
 
 **Before flashing a new firmware update always make a backup of the model files and the radio.bin to your PC**
 
-*The X20, X20S, X18, X10S Express, X10 ISRM and X12S ISRM each have their own file sets with the exception of the Horus systems that share the same audio and bitmap files.*
+*The X20, X20S, X18, X10S Express, X10 ISRM and X12S ISRM each have their own file sets with the exception of the Horus systems that share the same audio and bitmap files.  The X20 and X20S share same audio and bitmap files.*
 
 - While holding Enter down press power on.
 - System displays "Bootloader".
