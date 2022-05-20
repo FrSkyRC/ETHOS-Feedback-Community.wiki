@@ -30,7 +30,7 @@ To simplify, currently the steps are set to 20% (0, 20, 40, 60, 80, 100).
 
 _Note : No command is provided for knob P3. There no key to set slider or knob to neutral._
 
-![Pots Move](https://zupimages.net/up/21/23/smk5.png)
+![Pots Move](https://zupimages.net/up/21/13/oonf.png)
 
 ## Other keyboard shortcuts to navigate in the user interface
 
