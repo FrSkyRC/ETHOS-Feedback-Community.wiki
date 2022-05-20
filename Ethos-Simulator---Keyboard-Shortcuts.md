@@ -1,5 +1,3 @@
-# Ethos Simulator - Keyboard Shortcuts
-
 You want to use the Ethos simulator to test its potential with your programs ?
 
 Here are the keyboard shortcuts to interact with the simulator.
