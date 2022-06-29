@@ -1,4 +1,4 @@
-Ethos sounds are automatically generated with the Google Cloud Text-to-Speech service, or the gTTS engine (only english):
+Ethos sounds are automatically generated with the Google Cloud Text-to-Speech service, or the gTTS engine (english):
 https://cloud.google.com/text-to-speech
 
 Here are the voices and parameters which are used:
