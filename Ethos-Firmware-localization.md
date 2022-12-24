@@ -1,5 +1,3 @@
-# ETHOS FIRMWARE LOCALIZATION
-
 Thank you for helping on FrSky Ethos localization!
 
 ### What you need
