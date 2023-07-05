@@ -25,7 +25,7 @@ You will find there the file which has been used for the current simulator trans
 
 #### Find the directory where your Ethos settings are stored
 
-It should be something like C:\Users\\\<username>\\\.ethos\\<radio>
+It should be something like C:\Users\\\<username>\\\.ethos\\\<radio\>
 
 #### Create the i18n subdirectory and copy your translations file there
 
