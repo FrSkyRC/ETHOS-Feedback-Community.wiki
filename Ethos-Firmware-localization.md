@@ -13,7 +13,7 @@ Choose the right language in the simulator
 
 #### Find the directory where you installed the simulator
 
-It should be something like C:\Program Files (x86)\FrSky\Ethos
+It should be something like C:\Program Files (x86)\FrSky\Ethos\X20S
 
 ![image](https://user-images.githubusercontent.com/50834778/110788582-17f75d00-826f-11eb-87c3-5675ca2787dd.png)
 
@@ -25,7 +25,7 @@ You will find there the file which has been used for the current simulator trans
 
 #### Find the directory where your Ethos settings are stored
 
-It should be something like C:\Users\\\<username>\\\.ethos<radio>
+It should be something like C:\Users\\\<username>\\\.ethos\\<radio>
 
 #### Create the i18n subdirectory and copy your translations file there
 
