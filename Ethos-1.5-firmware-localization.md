@@ -23,8 +23,6 @@ You will find there the file which has been used for the current simulator trans
 
 ![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/46de99ad-acc1-4905-aeef-aaaa91950786)
 
-![image](https://user-images.githubusercontent.com/50834778/110791372-69edb200-8272-11eb-926d-8ccd570010ef.png)
-
 #### Find the directory where your Ethos settings are stored
 
 It should be something like C:\Users\\\<username>\\\.ethosX20S
