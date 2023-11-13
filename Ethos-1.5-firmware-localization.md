@@ -17,7 +17,7 @@ It should be something like C:\Program Files (x86)\FrSky\Ethos\X20S
 
 ![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/56118732-26ac-4e87-a69a-c2a3b4cea5da)
 
-#### Enter in the directory "i18n" and find the file associated to your language
+#### Enter in the directory "i18n" and find the CSV file associated to your language
 
 You will find there the file which has been used for the current simulator translations. Don't modify the files in this directory, your changes won't be taken into account. Instead follow the next steps!
 
