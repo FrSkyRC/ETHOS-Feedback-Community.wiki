@@ -35,7 +35,7 @@ It should be something like C:\Users\\\<username>\\\.ethosX20S
 
 #### Edit the translations file and save it with UTF-8 encoding
 
-![image](https://user-images.githubusercontent.com/50834778/110908426-167d7180-830f-11eb-9847-ba841d4c080a.png)
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/bf451180-fc2b-4372-8b02-37aef37b97d1)
 
 #### Now restart the simulator to check your translations. It's mandatory to restart it after each change to take it into account.
 
