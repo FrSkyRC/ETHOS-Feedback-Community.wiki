@@ -15,7 +15,7 @@ Choose the right language in the simulator
 
 It should be something like C:\Program Files (x86)\FrSky\Ethos\X20S
 
-![image](https://user-images.githubusercontent.com/50834778/110788582-17f75d00-826f-11eb-87c3-5675ca2787dd.png)
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/56118732-26ac-4e87-a69a-c2a3b4cea5da)
 
 #### Enter in the directory "i18n" and find the file associated to your language
 
