@@ -27,9 +27,9 @@ You will find there the file which has been used for the current simulator trans
 
 It should be something like C:\Users\\\<username>\\\.ethosX20S
 
-#### Create the i18n subdirectory and copy your translations file there
+#### Create the translations subdirectory and copy your translations file there
 
-![image](https://user-images.githubusercontent.com/50834778/111157269-fbbd2e00-8596-11eb-8a6c-56585847d293.png)
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/13a90051-26c5-4d48-bd04-7a1af3202785)
 
 ###  Now work on your translations
 
