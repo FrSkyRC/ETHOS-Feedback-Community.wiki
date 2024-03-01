@@ -6,13 +6,13 @@ Viewer for .txt (text) files, but also for .md (markdown) files
 
 ![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/791dcd71-45c4-4c32-9a3d-374cd7509e30)
 
-- New text home widget
+## New text home widget
 
 .txt (text) or .md (markdown) files can be displayed inside the Text widget
 
 ![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/47bd0a4d-2f0b-4028-ba99-cfde17bc212c)
 
-- Custom text checklist
+## Custom text checklist
 
 .txt (text) or .md (markdown) files displayed in Checklists
 
