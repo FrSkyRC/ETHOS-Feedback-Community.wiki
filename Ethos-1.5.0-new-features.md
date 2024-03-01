@@ -18,12 +18,45 @@ Viewer for .txt (text) files, but also for .md (markdown) files
 
 ![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/b73e1859-8b5a-4495-b5d9-605eaadb3e93)
 
+# Audio
 
-## [Audio]
-- Multiple voices support (i.e. "male" for some prompts and "female" for other)
-- Possibility to play a sequence of audio files (i.e. "Altitude" ... "200 meters")
-- Wait duration and Wait condition allowed in sequences (i.e. to play an aerobbatic sequence)
-- Timers audio section which allows more flexibillity (voice countdown, beep countdown, play a file when the timer reaches a special value, etc.)
+## Multiple voices support
+
+Up to 3 voices allowed, system wide. The main voice is used for system prompts, but the other voices can be chosen for the Play audio function or Timer audio actions (i.e. "male" for some prompts and "female" for other)
+
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/5135a066-0d36-42e8-ac5b-c23fb782fba7)
+
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/9868c6da-51a6-45b4-831b-d212a471c49f)
+
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/66aef9db-70b2-4760-812d-31987b106975)
+
+## Play sequence
+
+Values and Files can be played in sequence within the same function, their order is easily modifiable and cloneable (i.e. "Altitude" ... "200 meters")
+
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/0b4f47e4-b41c-4a1f-8616-ac774ebbe57c)
+
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/6fbe0e2c-f99e-4820-939e-5405665a7c3f)
+
+Conditions (Source or Duration) may be inserted inside the sequence so that the next prompt is played once the condition is true (i.e. to play aerobbatic sequences)
+
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/2ff8bcee-5b72-45d3-b888-5db141eb6639)
+
+A Reset condition will restart the sequence from the beginning at any moment
+
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/84951a5c-3cd3-40ab-a3b0-815309dfaee9)
+
+
+## Timer audio actions
+
+New section added to all timers to allow more flexibillity
+- voice countdown
+- beep countdown
+- play a file when the timer reaches a special value
+- etc.
+
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/7d17b2ab-ef22-4711-abab-9e4c6ab24a5a)
+
 
 ## [Vars]
 - New Vars module added
