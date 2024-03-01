@@ -197,4 +197,7 @@ The complete System / Wireless screen has been removed and functions moved to wh
 
 ## Multimodule telemetry support
 
+![image](https://github.com/FrSkyRC/ETHOS-Feedback-Community/assets/50834778/dbea4c58-20a3-4cc8-b344-b3f222e8fc50)
+
+
 
