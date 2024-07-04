@@ -25,7 +25,7 @@ You will find there the file which has been used for the current simulator trans
 
 #### Find the directory where your Ethos settings are stored
 
-It should be something like C:\Users\\\<username>\\\.ethosX20S
+It should be something like C:\Users\\\<username>\\\.ethos\\X20S
 
 #### Create the translations subdirectory and copy your translations file there
 
