@@ -47,7 +47,6 @@ _TODO a new tool is coming in Ethos Suite for that purpose!_
 
 ### How to push your translations so that they are taken into account in the next release
 
-You will need to clone this repository, using any git tool (like github). Once this directory is cloned, you may replace the existing file with your own one, then push your modifications, and open a Pull Request.
+You will need to clone this repository, using any git tool (the easiest solution today seems GitHub Desktop). Once this directory is cloned, you may replace the existing file with your own one, then open your own fork and push your modifications, then you may open a Pull Request so that it can be reviewed and integrated.
 
 Thanks a lot for your participation!
-
