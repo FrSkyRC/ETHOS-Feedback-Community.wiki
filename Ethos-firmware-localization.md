@@ -1,5 +1,7 @@
 Thank you for helping on FrSky Ethos localization!
 
+# How to edit translations
+
 ### What you need
 
 1) the Ethos simulator (installation is explained [here](https://github.com/FrSkyRC/ETHOS-Feedback-Community/wiki/Ethos-simulators))
@@ -41,9 +43,15 @@ It should be something like C:\Users\\\<username>\\\.ethos\\X20S
 
 ![image](https://user-images.githubusercontent.com/50834778/110910759-12068800-8312-11eb-8af1-82dfc3c1325a.png)
 
-### Publish your new translation file to github so that it can be taken into account in the next release
+# How to "compile" your translations so that they can be used on the radio
 
-![image](https://user-images.githubusercontent.com/50834778/110911151-9ce78280-8312-11eb-9427-b9e984f1c1e7.png)
+_TODO a new tool is coming in Ethos Suite for that purpose!_
+
+# How to push your translations so that they are taken into account in the next release
+
+You will need to clone this repository, using any git tool (like github). Once this directory is cloned, you may replace the existing file with your own one, then push your modifications, and open a Pull Request.
+
+
 
 Thanks a lot for your participation!
 
