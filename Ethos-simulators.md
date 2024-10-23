@@ -26,3 +26,5 @@ Download them on your computer
 
 You can now click on the simulator keys to navigate, or use the keyboard and rotary encoder
 
+Here is the page where the shortcuts are explained:
+https://github.com/FrSkyRC/ETHOS-Feedback-Community/wiki/Ethos-Simulator---Keyboard-Shortcuts
